@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.education",
  "selector": "section[id], header, footer",
- "takenAt": "2026-11-29",
+ "takenAt": "2026-12-01",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -264,7 +264,7 @@
        "where": ".course-card__header › .course-card__age-badge › div"
       },
       {
-       "t": "Графіка та анімація",
+       "t": "Графіка та ілюстрація",
        "where": ".course-card__body › .course-card__title › h3"
       },
       {
@@ -2324,7 +2324,7 @@
        "where": ".course-card__header › .course-card__age-badge › div"
       },
       {
-       "t": "Графіка та анімація",
+       "t": "Графіка та ілюстрація",
        "where": ".course-card__body › .course-card__title › h3"
       },
       {
@@ -4360,7 +4360,7 @@
        "where": ".course-card__header › .course-card__age-badge › div"
       },
       {
-       "t": "Графіка та анімація",
+       "t": "Графіка та ілюстрація",
        "where": ".course-card__body › .course-card__title › h3"
       },
       {
