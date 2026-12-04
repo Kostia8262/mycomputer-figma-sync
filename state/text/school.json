@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.school",
  "selector": "section[id], header, footer",
- "takenAt": "2026-12-02",
+ "takenAt": "2026-12-04",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -316,7 +316,7 @@
        "where": ".course-card__body › .course-card__features › li"
       },
       {
-       "t": "⏱ 15–18 місяців",
+       "t": "⏱ 18 місяців",
        "where": ".course-card__footer › .course-card__info › span"
       },
       {
@@ -591,7 +591,7 @@
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
-       "t": "Один раз на тиждень, 90 хв",
+       "t": "Один раз на тиждень, 90 хв — програма та сама, проходите повільніше",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
@@ -1726,6 +1726,10 @@
       },
       {
        "t": "Статті",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "Курси дизайну і 3D для дорослих",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -2124,7 +2128,7 @@
        "where": ".course-card__body › .course-card__features › li"
       },
       {
-       "t": "⏱ 15–18 місяців",
+       "t": "⏱ 18 місяців",
        "where": ".course-card__footer › .course-card__info › span"
       },
       {
@@ -2399,7 +2403,7 @@
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
-       "t": "Один раз на тиждень, 90 хв",
+       "t": "Один раз на тиждень, 90 хв — програма та сама, проходите повільніше",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
@@ -3538,6 +3542,10 @@
       },
       {
        "t": "Статті",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "Курси дизайну і 3D для дорослих",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -3904,7 +3912,7 @@
        "where": ".course-card__body › .course-card__features › li"
       },
       {
-       "t": "⏱ 15–18 місяців",
+       "t": "⏱ 18 місяців",
        "where": ".course-card__footer › .course-card__info › span"
       },
       {
@@ -4179,7 +4187,7 @@
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
-       "t": "Один раз на тиждень, 90 хв",
+       "t": "Один раз на тиждень, 90 хв — програма та сама, проходите повільніше",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
@@ -5218,6 +5226,10 @@
       },
       {
        "t": "Статті",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "Курси дизайну і 3D для дорослих",
        "where": ".footer__links › .footer__col › li"
       },
       {

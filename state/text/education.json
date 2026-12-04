@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.education",
  "selector": "section[id], header, footer",
- "takenAt": "2026-12-02",
+ "takenAt": "2026-12-04",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -1802,6 +1802,10 @@
       },
       {
        "t": "Дошколярик — підготовка до школи",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "Комп'ютерні курси для дорослих",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -3865,6 +3869,10 @@
        "where": ".footer__links › .footer__col › li"
       },
       {
+       "t": "Комп'ютерні курси для дорослих",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
        "t": "КОНТАКТИ",
        "where": ".footer__links › .footer__col › h4"
       },
@@ -5810,6 +5818,10 @@
       },
       {
        "t": "Дошколярик — підготовка до школи",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "Комп'ютерні курси для дорослих",
        "where": ".footer__links › .footer__col › li"
       },
       {
