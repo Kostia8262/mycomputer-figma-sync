@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.education",
  "selector": "section[id], header, footer",
- "takenAt": "2026-12-08",
+ "takenAt": "2026-12-09",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -1914,10 +1914,6 @@
       },
       {
        "t": "Дніпро",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Київ",
        "where": ".container › .footer__ages › a"
       },
       {
@@ -3981,10 +3977,6 @@
        "where": ".container › .footer__ages › a"
       },
       {
-       "t": "Київ",
-       "where": ".container › .footer__ages › a"
-      },
-      {
        "t": "Івано-Франківськ",
        "where": ".container › .footer__ages › a"
       },
@@ -5930,10 +5922,6 @@
       },
       {
        "t": "Дніпро",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Київ",
        "where": ".container › .footer__ages › a"
       },
       {
