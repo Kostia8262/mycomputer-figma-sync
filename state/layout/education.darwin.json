@@ -14146,7 +14146,7 @@
     {
       "viewport": "mobile",
       "width": 390,
-      "documentHeight": 17059,
+      "documentHeight": 17090,
       "sections": [
         {
           "key": "#header",
@@ -15618,7 +15618,7 @@
           },
           "size": {
             "w": 390,
-            "h": 834.6
+            "h": 861.3
           },
           "styles": {
             "display": "block",
@@ -15640,7 +15640,7 @@
             "::before": {
               "content": "\"\"",
               "width": "390px",
-              "height": "834.609px",
+              "height": "861.297px",
               "backgroundColor": "rgba(0, 0, 0, 0)"
             },
             "::after": {
@@ -15660,7 +15660,7 @@
               },
               "size": {
                 "w": 390,
-                "h": 722.6
+                "h": 749.3
               },
               "styles": {
                 "display": "block",
@@ -15846,7 +15846,7 @@
                   },
                   "size": {
                     "w": 358,
-                    "h": 386.1
+                    "h": 412.8
                   },
                   "styles": {
                     "display": "block",
@@ -15871,11 +15871,11 @@
                       },
                       "size": {
                         "w": 358,
-                        "h": 386.1
+                        "h": 412.8
                       },
                       "children": [
                         {
-                          "key": ".course-card.course-card--popular",
+                          "key": ".course-card[0]",
                           "tag": "div",
                           "rel": {
                             "x": 0,
@@ -15883,12 +15883,12 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         },
                         {
-                          "key": ".course-card[0]",
+                          "key": ".course-card.course-card--popular",
                           "tag": "div",
                           "rel": {
                             "x": 238.3,
@@ -15896,7 +15896,7 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         },
@@ -15909,7 +15909,7 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         },
@@ -15922,7 +15922,7 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         },
@@ -15935,7 +15935,7 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         },
@@ -15948,7 +15948,7 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         },
@@ -15961,7 +15961,7 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         },
@@ -15974,7 +15974,7 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         },
@@ -15987,7 +15987,7 @@
                           },
                           "size": {
                             "w": 222.3,
-                            "h": 358.1
+                            "h": 384.8
                           },
                           "bordered": true
                         }
@@ -16002,7 +16002,7 @@
                       },
                       "size": {
                         "w": 56,
-                        "h": 386.1
+                        "h": 412.8
                       }
                     },
                     {
@@ -16014,7 +16014,7 @@
                       },
                       "size": {
                         "w": 56,
-                        "h": 386.1
+                        "h": 412.8
                       }
                     }
                   ]
@@ -16024,7 +16024,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 16,
-                    "y": 686.6
+                    "y": 713.3
                   },
                   "size": {
                     "w": 358,
@@ -16236,7 +16236,7 @@
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 3377.6
+            "y": 3404.3
           },
           "size": {
             "w": 390,
@@ -16581,14 +16581,14 @@
               ]
             }
           ],
-          "absoluteTop": 3377.6
+          "absoluteTop": 3404.3
         },
         {
           "key": "#stats",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 4320.3
+            "y": 4347
           },
           "size": {
             "w": 390,
@@ -16970,18 +16970,18 @@
               ]
             }
           ],
-          "absoluteTop": 4320.3
+          "absoluteTop": 4347
         },
         {
           "key": "#pricing",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 5655
+            "y": 5681.7
           },
           "size": {
             "w": 390,
-            "h": 1606.3
+            "h": 1626.3
           },
           "styles": {
             "display": "block",
@@ -17009,7 +17009,7 @@
               },
               "size": {
                 "w": 390,
-                "h": 1494.3
+                "h": 1514.3
               },
               "styles": {
                 "display": "block",
@@ -17119,7 +17119,7 @@
                   },
                   "size": {
                     "w": 358,
-                    "h": 1181.6
+                    "h": 1201.6
                   },
                   "styles": {
                     "display": "grid",
@@ -17146,7 +17146,7 @@
                       },
                       "size": {
                         "w": 358,
-                        "h": 373.9
+                        "h": 393.9
                       },
                       "bordered": true,
                       "children": [
@@ -17189,7 +17189,7 @@
                           },
                           "size": {
                             "w": 308,
-                            "h": 96
+                            "h": 116
                           },
                           "styles": {
                             "marginBottom": "20px"
@@ -17200,7 +17200,7 @@
                           "tag": "div",
                           "rel": {
                             "x": 25,
-                            "y": 196.4
+                            "y": 216.4
                           },
                           "size": {
                             "w": 308,
@@ -17216,13 +17216,13 @@
                           "tag": "a",
                           "rel": {
                             "x": 25,
-                            "y": 292.9
+                            "y": 312.9
                           },
                           "size": {
                             "w": 308,
                             "h": 52
                           },
-                          "text": "Записатись на пробне"
+                          "text": "Безкоштовне пробне"
                         }
                       ]
                     },
@@ -17231,7 +17231,7 @@
                       "tag": "div",
                       "rel": {
                         "x": 0,
-                        "y": 393.9
+                        "y": 413.9
                       },
                       "size": {
                         "w": 358,
@@ -17311,7 +17311,7 @@
                             "w": 308,
                             "h": 52
                           },
-                          "text": "Записатись на пробне"
+                          "text": "Безкоштовне пробне"
                         }
                       ]
                     },
@@ -17320,7 +17320,7 @@
                       "tag": "div",
                       "rel": {
                         "x": 0,
-                        "y": 807.8
+                        "y": 827.8
                       },
                       "size": {
                         "w": 358,
@@ -17400,7 +17400,7 @@
                             "w": 308,
                             "h": 52
                           },
-                          "text": "Записатись на пробне"
+                          "text": "Безкоштовне пробне"
                         }
                       ]
                     }
@@ -17411,7 +17411,7 @@
                   "tag": "p",
                   "rel": {
                     "x": 16,
-                    "y": 1392.3
+                    "y": 1412.3
                   },
                   "size": {
                     "w": 358,
@@ -17436,14 +17436,14 @@
               ]
             }
           ],
-          "absoluteTop": 5655
+          "absoluteTop": 5681.7
         },
         {
           "key": "#certificate",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7261.3
+            "y": 7308
           },
           "size": {
             "w": 390,
@@ -17626,18 +17626,18 @@
               ]
             }
           ],
-          "absoluteTop": 7261.3
+          "absoluteTop": 7308
         },
         {
           "key": "#reviews",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7935.5
+            "y": 7982.2
           },
           "size": {
             "w": 390,
-            "h": 728.2
+            "h": 720.2
           },
           "styles": {
             "display": "block",
@@ -17665,7 +17665,7 @@
               },
               "size": {
                 "w": 390,
-                "h": 616.2
+                "h": 608.2
               },
               "styles": {
                 "display": "block",
@@ -18065,7 +18065,7 @@
                   },
                   "size": {
                     "w": 358,
-                    "h": 8
+                    "h": 0
                   },
                   "styles": {
                     "display": "flex",
@@ -18082,289 +18082,23 @@
                     "opacity": "1",
                     "borderTopColor": "rgb(15, 14, 26)",
                     "textAlign": "start"
-                  },
-                  "children": [
-                    {
-                      "key": ".reviews__dot.active",
-                      "tag": "span",
-                      "rel": {
-                        "x": 22,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 20,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[0]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 48,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[1]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 62,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[2]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 76,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[3]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 90,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[4]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 104,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[5]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 118,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[6]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 132,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[7]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 146,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[8]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 160,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[9]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 174,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[10]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 188,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[11]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 202,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[12]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 216,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[13]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 230,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[14]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 244,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[15]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 258,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[16]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 272,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[17]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 286,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[18]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 300,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[19]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 314,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".reviews__dot[20]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 328,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    }
-                  ]
+                  }
                 }
               ]
             }
           ],
-          "absoluteTop": 7935.5
+          "absoluteTop": 7982.2
         },
         {
           "key": "#articles",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 8663.7
+            "y": 8702.4
           },
           "size": {
             "w": 390,
-            "h": 809.8
+            "h": 801.8
           },
           "styles": {
             "display": "block",
@@ -18386,7 +18120,7 @@
             "::before": {
               "content": "\"\"",
               "width": "390px",
-              "height": "809.828px",
+              "height": "801.828px",
               "backgroundColor": "rgba(0, 0, 0, 0)"
             },
             "::after": {
@@ -18406,7 +18140,7 @@
               },
               "size": {
                 "w": 390,
-                "h": 697.8
+                "h": 689.8
               },
               "styles": {
                 "display": "block",
@@ -18851,7 +18585,7 @@
                   },
                   "size": {
                     "w": 358,
-                    "h": 8
+                    "h": 0
                   },
                   "styles": {
                     "display": "flex",
@@ -18868,88 +18602,14 @@
                     "opacity": "1",
                     "borderTopColor": "rgb(15, 14, 26)",
                     "textAlign": "start"
-                  },
-                  "children": [
-                    {
-                      "key": ".articles-dot.active",
-                      "tag": "span",
-                      "rel": {
-                        "x": 138.8,
-                        "y": -1.2
-                      },
-                      "size": {
-                        "w": 10.4,
-                        "h": 10.4
-                      }
-                    },
-                    {
-                      "key": ".articles-dot[0]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 154,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".articles-dot[1]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 168,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".articles-dot[2]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 182,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".articles-dot[3]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 196,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    },
-                    {
-                      "key": ".articles-dot[4]",
-                      "tag": "span",
-                      "rel": {
-                        "x": 210,
-                        "y": 0
-                      },
-                      "size": {
-                        "w": 8,
-                        "h": 8
-                      }
-                    }
-                  ]
+                  }
                 },
                 {
                   "key": ".articles__footer",
                   "tag": "div",
                   "rel": {
                     "x": 16,
-                    "y": 569
+                    "y": 561
                   },
                   "size": {
                     "w": 358,
@@ -19008,14 +18668,14 @@
               ]
             }
           ],
-          "absoluteTop": 8663.7
+          "absoluteTop": 8702.4
         },
         {
           "key": "#faq",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 9473.5
+            "y": 9504.2
           },
           "size": {
             "w": 390,
@@ -19368,14 +19028,14 @@
               ]
             }
           ],
-          "absoluteTop": 9473.5
+          "absoluteTop": 9504.2
         },
         {
           "key": "#contact",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 10923.5
+            "y": 10954.2
           },
           "size": {
             "w": 390,
@@ -19633,14 +19293,14 @@
               ]
             }
           ],
-          "absoluteTop": 10923.5
+          "absoluteTop": 10954.2
         },
         {
           "key": "#brief",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 12979.1
+            "y": 13009.8
           },
           "size": {
             "w": 390,
@@ -19823,14 +19483,14 @@
               ]
             }
           ],
-          "absoluteTop": 12979.1
+          "absoluteTop": 13009.8
         },
         {
           "key": ".footer",
           "tag": "footer",
           "rel": {
             "x": 0,
-            "y": 14737.5
+            "y": 14768.2
           },
           "size": {
             "w": 390,
@@ -21097,7 +20757,7 @@
               ]
             }
           ],
-          "absoluteTop": 14737.5
+          "absoluteTop": 14768.2
         }
       ]
     }
