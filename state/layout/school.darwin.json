@@ -7,7 +7,7 @@
     {
       "viewport": "desktop",
       "width": 1440,
-      "documentHeight": 10797,
+      "documentHeight": 10829,
       "sections": [
         {
           "key": "#header",
@@ -1105,7 +1105,7 @@
           },
           "size": {
             "w": 1440,
-            "h": 1006.1
+            "h": 1038.6
           },
           "styles": {
             "display": "block",
@@ -1133,7 +1133,7 @@
               },
               "size": {
                 "w": 1160,
-                "h": 830.1
+                "h": 862.6
               },
               "styles": {
                 "display": "block",
@@ -1233,7 +1233,7 @@
                   },
                   "size": {
                     "w": 1112,
-                    "h": 561.7
+                    "h": 594.2
                   },
                   "styles": {
                     "display": "grid",
@@ -1260,7 +1260,7 @@
                       },
                       "size": {
                         "w": 357.3,
-                        "h": 269.9
+                        "h": 302.4
                       },
                       "bordered": true,
                       "children": [
@@ -1337,7 +1337,67 @@
                       },
                       "size": {
                         "w": 357.3,
-                        "h": 269.9
+                        "h": 302.4
+                      },
+                      "bordered": true,
+                      "children": [
+                        {
+                          "key": ".benefit-card__icon-wrap",
+                          "tag": "div",
+                          "rel": {
+                            "x": 29,
+                            "y": 33
+                          },
+                          "size": {
+                            "w": 52,
+                            "h": 52
+                          },
+                          "styles": {
+                            "marginBottom": "18px"
+                          },
+                          "bordered": true
+                        },
+                        {
+                          "key": "h3",
+                          "tag": "h3",
+                          "rel": {
+                            "x": 29,
+                            "y": 103
+                          },
+                          "size": {
+                            "w": 299.3,
+                            "h": 61.2
+                          },
+                          "styles": {
+                            "marginBottom": "10px"
+                          },
+                          "text": "Пробне з тим самим викладачем"
+                        },
+                        {
+                          "key": "p",
+                          "tag": "p",
+                          "rel": {
+                            "x": 29,
+                            "y": 174.2
+                          },
+                          "size": {
+                            "w": 299.3,
+                            "h": 95.2
+                          },
+                          "text": "Пробне заняття — 60 хвилин, безкоштовно "
+                        }
+                      ]
+                    },
+                    {
+                      "key": ".benefit-card[0]",
+                      "tag": "div",
+                      "rel": {
+                        "x": 754.7,
+                        "y": 0
+                      },
+                      "size": {
+                        "w": 357.3,
+                        "h": 302.4
                       },
                       "bordered": true,
                       "children": [
@@ -1389,15 +1449,15 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[0]",
+                      "key": ".benefit-card[1]",
                       "tag": "div",
                       "rel": {
-                        "x": 754.7,
-                        "y": 0
+                        "x": 0,
+                        "y": 322.4
                       },
                       "size": {
                         "w": 357.3,
-                        "h": 269.9
+                        "h": 271.8
                       },
                       "bordered": true,
                       "children": [
@@ -1449,11 +1509,11 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[1]",
+                      "key": ".benefit-card[2]",
                       "tag": "div",
                       "rel": {
-                        "x": 0,
-                        "y": 289.9
+                        "x": 377.3,
+                        "y": 322.4
                       },
                       "size": {
                         "w": 357.3,
@@ -1509,11 +1569,11 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[2]",
+                      "key": ".benefit-card[3]",
                       "tag": "div",
                       "rel": {
-                        "x": 377.3,
-                        "y": 289.9
+                        "x": 754.7,
+                        "y": 322.4
                       },
                       "size": {
                         "w": 357.3,
@@ -1567,66 +1627,6 @@
                           "text": "Офіційний сертифікат про закінчення курс"
                         }
                       ]
-                    },
-                    {
-                      "key": ".benefit-card[3]",
-                      "tag": "div",
-                      "rel": {
-                        "x": 754.7,
-                        "y": 289.9
-                      },
-                      "size": {
-                        "w": 357.3,
-                        "h": 271.8
-                      },
-                      "bordered": true,
-                      "children": [
-                        {
-                          "key": ".benefit-card__icon-wrap",
-                          "tag": "div",
-                          "rel": {
-                            "x": 29,
-                            "y": 33
-                          },
-                          "size": {
-                            "w": 52,
-                            "h": 52
-                          },
-                          "styles": {
-                            "marginBottom": "18px"
-                          },
-                          "bordered": true
-                        },
-                        {
-                          "key": "h3",
-                          "tag": "h3",
-                          "rel": {
-                            "x": 29,
-                            "y": 103
-                          },
-                          "size": {
-                            "w": 299.3,
-                            "h": 30.6
-                          },
-                          "styles": {
-                            "marginBottom": "10px"
-                          },
-                          "text": "Підтримка 24/7"
-                        },
-                        {
-                          "key": "p",
-                          "tag": "p",
-                          "rel": {
-                            "x": 29,
-                            "y": 143.6
-                          },
-                          "size": {
-                            "w": 299.3,
-                            "h": 47.6
-                          },
-                          "text": "Чат з викладачем, допомога із завданнями"
-                        }
-                      ]
                     }
                   ]
                 }
@@ -1640,7 +1640,7 @@
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 1976.9
+            "y": 2009.4
           },
           "size": {
             "w": 1440,
@@ -2132,14 +2132,14 @@
               ]
             }
           ],
-          "absoluteTop": 1976.9
+          "absoluteTop": 2009.4
         },
         {
           "key": "#how-it-works",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 2848
+            "y": 2880.5
           },
           "size": {
             "w": 1440,
@@ -2505,14 +2505,14 @@
               ]
             }
           ],
-          "absoluteTop": 2848
+          "absoluteTop": 2880.5
         },
         {
           "key": "#stats",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 3477.9
+            "y": 3510.4
           },
           "size": {
             "w": 1440,
@@ -2894,14 +2894,14 @@
               ]
             }
           ],
-          "absoluteTop": 3477.9
+          "absoluteTop": 3510.4
         },
         {
           "key": "#pricing",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 4132.6
+            "y": 4165.1
           },
           "size": {
             "w": 1440,
@@ -3333,14 +3333,14 @@
               ]
             }
           ],
-          "absoluteTop": 4132.6
+          "absoluteTop": 4165.1
         },
         {
           "key": "#certificate",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 4892
+            "y": 4924.5
           },
           "size": {
             "w": 1440,
@@ -3522,14 +3522,14 @@
               ]
             }
           ],
-          "absoluteTop": 4892
+          "absoluteTop": 4924.5
         },
         {
           "key": "#reviews",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 5334.3
+            "y": 5366.8
           },
           "size": {
             "w": 1440,
@@ -4190,14 +4190,14 @@
               ]
             }
           ],
-          "absoluteTop": 5334.3
+          "absoluteTop": 5366.8
         },
         {
           "key": "#articles",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 6475.2
+            "y": 6507.7
           },
           "size": {
             "w": 1440,
@@ -4866,14 +4866,14 @@
               ]
             }
           ],
-          "absoluteTop": 6475.2
+          "absoluteTop": 6507.7
         },
         {
           "key": "#faq",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7264.6
+            "y": 7297.1
           },
           "size": {
             "w": 1440,
@@ -5187,14 +5187,14 @@
               ]
             }
           ],
-          "absoluteTop": 7264.6
+          "absoluteTop": 7297.1
         },
         {
           "key": "#contact",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 8314
+            "y": 8346.5
           },
           "size": {
             "w": 1440,
@@ -5451,14 +5451,14 @@
               ]
             }
           ],
-          "absoluteTop": 8314
+          "absoluteTop": 8346.5
         },
         {
           "key": "#brief",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 9280.4
+            "y": 9312.9
           },
           "size": {
             "w": 1440,
@@ -5641,14 +5641,14 @@
               ]
             }
           ],
-          "absoluteTop": 9280.4
+          "absoluteTop": 9312.9
         },
         {
           "key": ".footer",
           "tag": "footer",
           "rel": {
             "x": 0,
-            "y": 10020.6
+            "y": 10053.1
           },
           "size": {
             "w": 1440,
@@ -6281,14 +6281,14 @@
               ]
             }
           ],
-          "absoluteTop": 10020.6
+          "absoluteTop": 10053.1
         }
       ]
     },
     {
       "viewport": "tablet",
       "width": 1024,
-      "documentHeight": 11888,
+      "documentHeight": 11992,
       "sections": [
         {
           "key": "#header",
@@ -7373,7 +7373,7 @@
           },
           "size": {
             "w": 1024,
-            "h": 1274.1
+            "h": 1378
           },
           "styles": {
             "display": "block",
@@ -7401,7 +7401,7 @@
               },
               "size": {
                 "w": 1024,
-                "h": 1098.1
+                "h": 1202
               },
               "styles": {
                 "display": "block",
@@ -7501,7 +7501,7 @@
                   },
                   "size": {
                     "w": 976,
-                    "h": 829.6
+                    "h": 933.5
                   },
                   "styles": {
                     "display": "grid",
@@ -7528,7 +7528,7 @@
                       },
                       "size": {
                         "w": 644,
-                        "h": 246.1
+                        "h": 350
                       },
                       "bordered": true,
                       "children": [
@@ -7605,7 +7605,67 @@
                       },
                       "size": {
                         "w": 312,
-                        "h": 246.1
+                        "h": 350
+                      },
+                      "bordered": true,
+                      "children": [
+                        {
+                          "key": ".benefit-card__icon-wrap",
+                          "tag": "div",
+                          "rel": {
+                            "x": 29,
+                            "y": 33
+                          },
+                          "size": {
+                            "w": 52,
+                            "h": 52
+                          },
+                          "styles": {
+                            "marginBottom": "18px"
+                          },
+                          "bordered": true
+                        },
+                        {
+                          "key": "h3",
+                          "tag": "h3",
+                          "rel": {
+                            "x": 29,
+                            "y": 103
+                          },
+                          "size": {
+                            "w": 254,
+                            "h": 61.2
+                          },
+                          "styles": {
+                            "marginBottom": "10px"
+                          },
+                          "text": "Пробне з тим самим викладачем"
+                        },
+                        {
+                          "key": "p",
+                          "tag": "p",
+                          "rel": {
+                            "x": 29,
+                            "y": 174.2
+                          },
+                          "size": {
+                            "w": 254,
+                            "h": 142.8
+                          },
+                          "text": "Пробне заняття — 60 хвилин, безкоштовно "
+                        }
+                      ]
+                    },
+                    {
+                      "key": ".benefit-card[0]",
+                      "tag": "div",
+                      "rel": {
+                        "x": 0,
+                        "y": 370
+                      },
+                      "size": {
+                        "w": 312,
+                        "h": 248
                       },
                       "bordered": true,
                       "children": [
@@ -7657,15 +7717,15 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[0]",
+                      "key": ".benefit-card[1]",
                       "tag": "div",
                       "rel": {
-                        "x": 0,
-                        "y": 266.1
+                        "x": 332,
+                        "y": 370
                       },
                       "size": {
                         "w": 312,
-                        "h": 295.6
+                        "h": 248
                       },
                       "bordered": true,
                       "children": [
@@ -7717,15 +7777,15 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[1]",
+                      "key": ".benefit-card[2]",
                       "tag": "div",
                       "rel": {
-                        "x": 332,
-                        "y": 266.1
+                        "x": 664,
+                        "y": 370
                       },
                       "size": {
                         "w": 312,
-                        "h": 295.6
+                        "h": 248
                       },
                       "bordered": true,
                       "children": [
@@ -7777,11 +7837,11 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[2]",
+                      "key": ".benefit-card[3]",
                       "tag": "div",
                       "rel": {
-                        "x": 664,
-                        "y": 266.1
+                        "x": 0,
+                        "y": 638
                       },
                       "size": {
                         "w": 312,
@@ -7835,66 +7895,6 @@
                           "text": "Офіційний сертифікат про закінчення курс"
                         }
                       ]
-                    },
-                    {
-                      "key": ".benefit-card[3]",
-                      "tag": "div",
-                      "rel": {
-                        "x": 0,
-                        "y": 581.7
-                      },
-                      "size": {
-                        "w": 312,
-                        "h": 248
-                      },
-                      "bordered": true,
-                      "children": [
-                        {
-                          "key": ".benefit-card__icon-wrap",
-                          "tag": "div",
-                          "rel": {
-                            "x": 29,
-                            "y": 33
-                          },
-                          "size": {
-                            "w": 52,
-                            "h": 52
-                          },
-                          "styles": {
-                            "marginBottom": "18px"
-                          },
-                          "bordered": true
-                        },
-                        {
-                          "key": "h3",
-                          "tag": "h3",
-                          "rel": {
-                            "x": 29,
-                            "y": 103
-                          },
-                          "size": {
-                            "w": 254,
-                            "h": 30.6
-                          },
-                          "styles": {
-                            "marginBottom": "10px"
-                          },
-                          "text": "Підтримка 24/7"
-                        },
-                        {
-                          "key": "p",
-                          "tag": "p",
-                          "rel": {
-                            "x": 29,
-                            "y": 143.6
-                          },
-                          "size": {
-                            "w": 254,
-                            "h": 71.4
-                          },
-                          "text": "Чат з викладачем, допомога із завданнями"
-                        }
-                      ]
                     }
                   ]
                 }
@@ -7908,7 +7908,7 @@
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 2202.4
+            "y": 2306.3
           },
           "size": {
             "w": 1024,
@@ -8400,14 +8400,14 @@
               ]
             }
           ],
-          "absoluteTop": 2202.4
+          "absoluteTop": 2306.3
         },
         {
           "key": "#how-it-works",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 3073.4
+            "y": 3177.3
           },
           "size": {
             "w": 1024,
@@ -8773,14 +8773,14 @@
               ]
             }
           ],
-          "absoluteTop": 3073.4
+          "absoluteTop": 3177.3
         },
         {
           "key": "#stats",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 3725.5
+            "y": 3829.4
           },
           "size": {
             "w": 1024,
@@ -9162,14 +9162,14 @@
               ]
             }
           ],
-          "absoluteTop": 3725.5
+          "absoluteTop": 3829.4
         },
         {
           "key": "#pricing",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 4612.6
+            "y": 4716.5
           },
           "size": {
             "w": 1024,
@@ -9601,14 +9601,14 @@
               ]
             }
           ],
-          "absoluteTop": 4612.6
+          "absoluteTop": 4716.5
         },
         {
           "key": "#certificate",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 5413.6
+            "y": 5517.5
           },
           "size": {
             "w": 1024,
@@ -9790,14 +9790,14 @@
               ]
             }
           ],
-          "absoluteTop": 5413.6
+          "absoluteTop": 5517.5
         },
         {
           "key": "#reviews",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 5855.5
+            "y": 5959.3
           },
           "size": {
             "w": 1024,
@@ -10458,14 +10458,14 @@
               ]
             }
           ],
-          "absoluteTop": 5855.5
+          "absoluteTop": 5959.3
         },
         {
           "key": "#articles",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7087.1
+            "y": 7191
           },
           "size": {
             "w": 1024,
@@ -11134,14 +11134,14 @@
               ]
             }
           ],
-          "absoluteTop": 7087.1
+          "absoluteTop": 7191
         },
         {
           "key": "#faq",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7876.6
+            "y": 7980.5
           },
           "size": {
             "w": 1024,
@@ -11455,14 +11455,14 @@
               ]
             }
           ],
-          "absoluteTop": 7876.6
+          "absoluteTop": 7980.5
         },
         {
           "key": "#contact",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 9176
+            "y": 9279.9
           },
           "size": {
             "w": 1024,
@@ -11719,14 +11719,14 @@
               ]
             }
           ],
-          "absoluteTop": 9176
+          "absoluteTop": 9279.9
         },
         {
           "key": "#brief",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 10211.8
+            "y": 10315.7
           },
           "size": {
             "w": 1024,
@@ -11909,14 +11909,14 @@
               ]
             }
           ],
-          "absoluteTop": 10211.8
+          "absoluteTop": 10315.7
         },
         {
           "key": ".footer",
           "tag": "footer",
           "rel": {
             "x": 0,
-            "y": 11084.8
+            "y": 11188.6
           },
           "size": {
             "w": 1024,
@@ -12549,14 +12549,14 @@
               ]
             }
           ],
-          "absoluteTop": 11084.8
+          "absoluteTop": 11188.6
         }
       ]
     },
     {
       "viewport": "mobile",
       "width": 390,
-      "documentHeight": 15763,
+      "documentHeight": 15802,
       "sections": [
         {
           "key": "#header",
@@ -13464,7 +13464,7 @@
           },
           "size": {
             "w": 390,
-            "h": 1556.7
+            "h": 1595.7
           },
           "styles": {
             "display": "block",
@@ -13492,7 +13492,7 @@
               },
               "size": {
                 "w": 390,
-                "h": 1444.7
+                "h": 1483.7
               },
               "styles": {
                 "display": "block",
@@ -13592,7 +13592,7 @@
                   },
                   "size": {
                     "w": 358,
-                    "h": 1182.7
+                    "h": 1221.7
                   },
                   "styles": {
                     "display": "grid",
@@ -13696,6 +13696,66 @@
                       },
                       "size": {
                         "w": 358,
+                        "h": 201.5
+                      },
+                      "bordered": true,
+                      "children": [
+                        {
+                          "key": ".benefit-card__icon-wrap",
+                          "tag": "div",
+                          "rel": {
+                            "x": 19,
+                            "y": 19
+                          },
+                          "size": {
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "marginBottom": "12px"
+                          },
+                          "bordered": true
+                        },
+                        {
+                          "key": "h3",
+                          "tag": "h3",
+                          "rel": {
+                            "x": 19,
+                            "y": 75
+                          },
+                          "size": {
+                            "w": 253.2,
+                            "h": 25.5
+                          },
+                          "styles": {
+                            "marginBottom": "4px"
+                          },
+                          "text": "Пробне з тим самим викладачем"
+                        },
+                        {
+                          "key": "p",
+                          "tag": "p",
+                          "rel": {
+                            "x": 19,
+                            "y": 104.5
+                          },
+                          "size": {
+                            "w": 320,
+                            "h": 78
+                          },
+                          "text": "Пробне заняття — 60 хвилин, безкоштовно "
+                        }
+                      ]
+                    },
+                    {
+                      "key": ".benefit-card[0]",
+                      "tag": "div",
+                      "rel": {
+                        "x": 0,
+                        "y": 472.7
+                      },
+                      "size": {
+                        "w": 358,
                         "h": 162.5
                       },
                       "bordered": true,
@@ -13748,11 +13808,11 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[0]",
+                      "key": ".benefit-card[1]",
                       "tag": "div",
                       "rel": {
                         "x": 0,
-                        "y": 433.7
+                        "y": 655.2
                       },
                       "size": {
                         "w": 358,
@@ -13808,11 +13868,11 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[1]",
+                      "key": ".benefit-card[2]",
                       "tag": "div",
                       "rel": {
                         "x": 0,
-                        "y": 635.7
+                        "y": 857.2
                       },
                       "size": {
                         "w": 358,
@@ -13868,11 +13928,11 @@
                       ]
                     },
                     {
-                      "key": ".benefit-card[2]",
+                      "key": ".benefit-card[3]",
                       "tag": "div",
                       "rel": {
                         "x": 0,
-                        "y": 818.2
+                        "y": 1039.7
                       },
                       "size": {
                         "w": 358,
@@ -13926,66 +13986,6 @@
                           "text": "Офіційний сертифікат про закінчення курс"
                         }
                       ]
-                    },
-                    {
-                      "key": ".benefit-card[3]",
-                      "tag": "div",
-                      "rel": {
-                        "x": 0,
-                        "y": 1020.2
-                      },
-                      "size": {
-                        "w": 358,
-                        "h": 162.5
-                      },
-                      "bordered": true,
-                      "children": [
-                        {
-                          "key": ".benefit-card__icon-wrap",
-                          "tag": "div",
-                          "rel": {
-                            "x": 19,
-                            "y": 19
-                          },
-                          "size": {
-                            "w": 44,
-                            "h": 44
-                          },
-                          "styles": {
-                            "marginBottom": "12px"
-                          },
-                          "bordered": true
-                        },
-                        {
-                          "key": "h3",
-                          "tag": "h3",
-                          "rel": {
-                            "x": 19,
-                            "y": 75
-                          },
-                          "size": {
-                            "w": 118.3,
-                            "h": 25.5
-                          },
-                          "styles": {
-                            "marginBottom": "4px"
-                          },
-                          "text": "Підтримка 24/7"
-                        },
-                        {
-                          "key": "p",
-                          "tag": "p",
-                          "rel": {
-                            "x": 19,
-                            "y": 104.5
-                          },
-                          "size": {
-                            "w": 320,
-                            "h": 39
-                          },
-                          "text": "Чат з викладачем, допомога із завданнями"
-                        }
-                      ]
                     }
                   ]
                 }
@@ -13999,7 +13999,7 @@
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 2566.7
+            "y": 2605.7
           },
           "size": {
             "w": 390,
@@ -14541,14 +14541,14 @@
               ]
             }
           ],
-          "absoluteTop": 2566.7
+          "absoluteTop": 2605.7
         },
         {
           "key": "#how-it-works",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 3364.2
+            "y": 3403.2
           },
           "size": {
             "w": 390,
@@ -14893,14 +14893,14 @@
               ]
             }
           ],
-          "absoluteTop": 3364.2
+          "absoluteTop": 3403.2
         },
         {
           "key": "#stats",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 4282.8
+            "y": 4321.8
           },
           "size": {
             "w": 390,
@@ -15282,14 +15282,14 @@
               ]
             }
           ],
-          "absoluteTop": 4282.8
+          "absoluteTop": 4321.8
         },
         {
           "key": "#pricing",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 5613.5
+            "y": 5652.5
           },
           "size": {
             "w": 390,
@@ -15721,14 +15721,14 @@
               ]
             }
           ],
-          "absoluteTop": 5613.5
+          "absoluteTop": 5652.5
         },
         {
           "key": "#certificate",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7173.3
+            "y": 7212.3
           },
           "size": {
             "w": 390,
@@ -15910,14 +15910,14 @@
               ]
             }
           ],
-          "absoluteTop": 7173.3
+          "absoluteTop": 7212.3
         },
         {
           "key": "#reviews",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7908
+            "y": 7947
           },
           "size": {
             "w": 390,
@@ -16459,14 +16459,14 @@
               ]
             }
           ],
-          "absoluteTop": 7908
+          "absoluteTop": 7947
         },
         {
           "key": "#articles",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 8636.1
+            "y": 8675.1
           },
           "size": {
             "w": 390,
@@ -17114,14 +17114,14 @@
               ]
             }
           ],
-          "absoluteTop": 8636.1
+          "absoluteTop": 8675.1
         },
         {
           "key": "#faq",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 9469.9
+            "y": 9508.9
           },
           "size": {
             "w": 390,
@@ -17435,14 +17435,14 @@
               ]
             }
           ],
-          "absoluteTop": 9469.9
+          "absoluteTop": 9508.9
         },
         {
           "key": "#contact",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 10675.2
+            "y": 10714.2
           },
           "size": {
             "w": 390,
@@ -17700,14 +17700,14 @@
               ]
             }
           ],
-          "absoluteTop": 10675.2
+          "absoluteTop": 10714.2
         },
         {
           "key": "#brief",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 12611.6
+            "y": 12650.6
           },
           "size": {
             "w": 390,
@@ -17890,14 +17890,14 @@
               ]
             }
           ],
-          "absoluteTop": 12611.6
+          "absoluteTop": 12650.6
         },
         {
           "key": ".footer",
           "tag": "footer",
           "rel": {
             "x": 0,
-            "y": 14181
+            "y": 14220
           },
           "size": {
             "w": 390,
@@ -18531,7 +18531,7 @@
               ]
             }
           ],
-          "absoluteTop": 14181
+          "absoluteTop": 14220
         }
       ]
     }

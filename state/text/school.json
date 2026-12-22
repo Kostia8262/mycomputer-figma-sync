@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.school",
  "selector": "section[id], header, footer",
- "takenAt": "2026-12-21",
+ "takenAt": "2026-12-22",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -155,6 +155,14 @@
        "where": ".benefits__grid › .benefit-card › p"
       },
       {
+       "t": "Пробне з тим самим викладачем",
+       "where": ".benefits__grid › .benefit-card › h3"
+      },
+      {
+       "t": "Пробне заняття — 60 хвилин, безкоштовно і без умов. Його проводить той самий викладач, який вестиме групу: ви одразу бач",
+       "where": ".benefits__grid › .benefit-card › p"
+      },
+      {
        "t": "🧑‍🤝‍🧑",
        "where": ".benefit-card__icon-wrap › .benefit-card__emoji › span"
       },
@@ -188,14 +196,6 @@
       },
       {
        "t": "Офіційний сертифікат про закінчення курсу. Разом із портфоліо стане вагомим аргументом у школах, ліцеях та університетах",
-       "where": ".benefits__grid › .benefit-card › p"
-      },
-      {
-       "t": "Підтримка 24/7",
-       "where": ".benefits__grid › .benefit-card › h3"
-      },
-      {
-       "t": "Чат з викладачем, допомога із завданнями та розбір помилок у будь-який час.",
        "where": ".benefits__grid › .benefit-card › p"
       }
      ]
@@ -1967,6 +1967,14 @@
        "where": ".benefits__grid › .benefit-card › p"
       },
       {
+       "t": "Пробне з тим самим викладачем",
+       "where": ".benefits__grid › .benefit-card › h3"
+      },
+      {
+       "t": "Пробне заняття — 60 хвилин, безкоштовно і без умов. Його проводить той самий викладач, який вестиме групу: ви одразу бач",
+       "where": ".benefits__grid › .benefit-card › p"
+      },
+      {
        "t": "🧑‍🤝‍🧑",
        "where": ".benefit-card__icon-wrap › .benefit-card__emoji › span"
       },
@@ -2000,14 +2008,6 @@
       },
       {
        "t": "Офіційний сертифікат про закінчення курсу. Разом із портфоліо стане вагомим аргументом у школах, ліцеях та університетах",
-       "where": ".benefits__grid › .benefit-card › p"
-      },
-      {
-       "t": "Підтримка 24/7",
-       "where": ".benefits__grid › .benefit-card › h3"
-      },
-      {
-       "t": "Чат з викладачем, допомога із завданнями та розбір помилок у будь-який час.",
        "where": ".benefits__grid › .benefit-card › p"
       }
      ]
@@ -3751,6 +3751,14 @@
        "where": ".benefits__grid › .benefit-card › p"
       },
       {
+       "t": "Пробне з тим самим викладачем",
+       "where": ".benefits__grid › .benefit-card › h3"
+      },
+      {
+       "t": "Пробне заняття — 60 хвилин, безкоштовно і без умов. Його проводить той самий викладач, який вестиме групу: ви одразу бач",
+       "where": ".benefits__grid › .benefit-card › p"
+      },
+      {
        "t": "🧑‍🤝‍🧑",
        "where": ".benefit-card__icon-wrap › .benefit-card__emoji › span"
       },
@@ -3784,14 +3792,6 @@
       },
       {
        "t": "Офіційний сертифікат про закінчення курсу. Разом із портфоліо стане вагомим аргументом у школах, ліцеях та університетах",
-       "where": ".benefits__grid › .benefit-card › p"
-      },
-      {
-       "t": "Підтримка 24/7",
-       "where": ".benefits__grid › .benefit-card › h3"
-      },
-      {
-       "t": "Чат з викладачем, допомога із завданнями та розбір помилок у будь-який час.",
        "where": ".benefits__grid › .benefit-card › p"
       }
      ]
