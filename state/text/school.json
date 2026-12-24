@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.school",
  "selector": "section[id], header, footer",
- "takenAt": "2026-12-22",
+ "takenAt": "2026-12-24",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -409,6 +409,38 @@
       },
       {
        "t": "✓ Готова 3D-модель для портфоліо",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "⏱ 12 місяців",
+       "where": ".course-card__footer › .course-card__info › span"
+      },
+      {
+       "t": "👥 Група до 6 осіб",
+       "where": ".course-card__footer › .course-card__info › span"
+      },
+      {
+       "t": "Безкоштовне пробне",
+       "where": ".course-card__footer › .btn › a"
+      },
+      {
+       "t": "10–18 років",
+       "where": ".course-card__header › .course-card__age-badge › div"
+      },
+      {
+       "t": "3D-друк для дітей",
+       "where": ".course-card__body › .course-card__title › h3"
+      },
+      {
+       "t": "✓ Моделювання в Tinkercad, FreeCAD і Blender",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "✓ Підготовка до друку в Orca Slicer",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "✓ Власні надруковані речі й механізми",
        "where": ".course-card__body › .course-card__features › li"
       },
       {
@@ -1628,7 +1660,7 @@
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
-       "t": "Пропущене заняття можна відпрацювати в інший день.",
+       "t": "Пропущене з поважної причини заняття можна відпрацювати за медичною довідкою чи іншим підтвердним документом.",
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
@@ -1686,6 +1718,10 @@
       },
       {
        "t": "3D у Blender (10–18 років)",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "3D-друк для дітей (10–18 років)",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -1771,6 +1807,38 @@
       {
        "t": "Натискаючи «Підписатися», ви погоджуєтесь отримувати листи та з політикою конфіденційності.",
        "where": ".footer__subscribe-box › .footer__subscribe-note › p"
+      },
+      {
+       "t": "Живете за кордоном:",
+       "where": ".container › .footer__ages › span"
+      },
+      {
+       "t": "Німеччина",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Польща",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Чехія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Британія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Іспанія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Італія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Румунія",
+       "where": ".container › .footer__ages › a"
       },
       {
        "t": "Онлайн-оплата карткою",
@@ -2234,6 +2302,38 @@
       {
        "t": "Безкоштовне пробне",
        "where": ".course-card__footer › .btn › a"
+      },
+      {
+       "t": "10–18 років",
+       "where": ".course-card__header › .course-card__age-badge › div"
+      },
+      {
+       "t": "3D-друк для дітей",
+       "where": ".course-card__body › .course-card__title › h3"
+      },
+      {
+       "t": "✓ Моделювання в Tinkercad, FreeCAD і Blender",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "✓ Підготовка до друку в Orca Slicer",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "✓ Власні надруковані речі й механізми",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "⏱ 12 місяців",
+       "where": ".course-card__footer › .course-card__info › span"
+      },
+      {
+       "t": "👥 Група до 6 осіб",
+       "where": ".course-card__footer › .course-card__info › span"
+      },
+      {
+       "t": "Безкоштовне пробне",
+       "where": ".course-card__footer › .btn › a"
       }
      ]
     },
@@ -3440,7 +3540,7 @@
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
-       "t": "Пропущене заняття можна відпрацювати в інший день.",
+       "t": "Пропущене з поважної причини заняття можна відпрацювати за медичною довідкою чи іншим підтвердним документом.",
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
@@ -3502,6 +3602,10 @@
       },
       {
        "t": "3D у Blender (10–18 років)",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "3D-друк для дітей (10–18 років)",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -3587,6 +3691,38 @@
       {
        "t": "Натискаючи «Підписатися», ви погоджуєтесь отримувати листи та з політикою конфіденційності.",
        "where": ".footer__subscribe-box › .footer__subscribe-note › p"
+      },
+      {
+       "t": "Живете за кордоном:",
+       "where": ".container › .footer__ages › span"
+      },
+      {
+       "t": "Німеччина",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Польща",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Чехія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Британія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Іспанія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Італія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Румунія",
+       "where": ".container › .footer__ages › a"
       },
       {
        "t": "Онлайн-оплата карткою",
@@ -4018,6 +4154,38 @@
       {
        "t": "Безкоштовне пробне",
        "where": ".course-card__footer › .btn › a"
+      },
+      {
+       "t": "10–18 років",
+       "where": ".course-card__header › .course-card__age-badge › div"
+      },
+      {
+       "t": "3D-друк для дітей",
+       "where": ".course-card__body › .course-card__title › h3"
+      },
+      {
+       "t": "✓ Моделювання в Tinkercad, FreeCAD і Blender",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "✓ Підготовка до друку в Orca Slicer",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "✓ Власні надруковані речі й механізми",
+       "where": ".course-card__body › .course-card__features › li"
+      },
+      {
+       "t": "⏱ 12 місяців",
+       "where": ".course-card__footer › .course-card__info › span"
+      },
+      {
+       "t": "👥 Група до 6 осіб",
+       "where": ".course-card__footer › .course-card__info › span"
+      },
+      {
+       "t": "Безкоштовне пробне",
+       "where": ".course-card__footer › .btn › a"
       }
      ]
     },
@@ -5124,7 +5292,7 @@
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
-       "t": "Пропущене заняття можна відпрацювати в інший день.",
+       "t": "Пропущене з поважної причини заняття можна відпрацювати за медичною довідкою чи іншим підтвердним документом.",
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
@@ -5186,6 +5354,10 @@
       },
       {
        "t": "3D у Blender (10–18 років)",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "3D-друк для дітей (10–18 років)",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -5271,6 +5443,38 @@
       {
        "t": "Натискаючи «Підписатися», ви погоджуєтесь отримувати листи та з політикою конфіденційності.",
        "where": ".footer__subscribe-box › .footer__subscribe-note › p"
+      },
+      {
+       "t": "Живете за кордоном:",
+       "where": ".container › .footer__ages › span"
+      },
+      {
+       "t": "Німеччина",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Польща",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Чехія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Британія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Іспанія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Італія",
+       "where": ".container › .footer__ages › a"
+      },
+      {
+       "t": "Румунія",
+       "where": ".container › .footer__ages › a"
       },
       {
        "t": "Онлайн-оплата карткою",
