@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.school",
  "selector": "section[id], header, footer",
- "takenAt": "2026-12-25",
+ "takenAt": "2026-12-26",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -659,7 +659,7 @@
        "where": ".pricing-card › .pricing-card__badge › div"
       },
       {
-       "t": "Подвійні групи та інд. навчання",
+       "t": "Подвійні групи",
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
@@ -695,23 +695,23 @@
        "where": ".pricing-card › .pricing-card__btn › a"
       },
       {
-       "t": "ДЛЯ ДОРОСЛИХ",
+       "t": "ОДИН НА ОДИН",
        "where": ".pricing-card › .pricing-card__badge › div"
       },
       {
-       "t": "Індивідуальний дорослий курс",
+       "t": "Індивідуальні заняття",
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
-       "t": "Індивідуально 2–3 рази на тиждень",
+       "t": "6 годин занять, 600 грн за годину",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
-       "t": "Доступ до матеріалів курсу назавжди",
+       "t": "Повна увага викладача",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
-       "t": "Від півтора до восьми місяців",
+       "t": "Доступ до матеріалів назавжди",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
@@ -719,11 +719,11 @@
        "where": ".pricing-card__price › .pricing-card__price-label › div"
       },
       {
-       "t": "12 000",
+       "t": "3 600",
        "where": ".pricing-card__price › .pricing-card__price-val › div"
       },
       {
-       "t": "грн/курс",
+       "t": "грн / 6 годин",
        "where": ".pricing-card__price › .pricing-card__price-val › span"
       },
       {
@@ -1680,7 +1680,11 @@
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
-       "t": "Двічі на тиждень або індивідуально — 3 800 грн на місяць.",
+       "t": "Двічі на тиждень у групі — 3 800 грн на місяць.",
+       "where": ".seo-section__grid › .seo-card › li"
+      },
+      {
+       "t": "Індивідуально — 3 600 грн за 6 годин.",
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
@@ -2539,7 +2543,7 @@
        "where": ".pricing-card › .pricing-card__badge › div"
       },
       {
-       "t": "Подвійні групи та інд. навчання",
+       "t": "Подвійні групи",
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
@@ -2575,23 +2579,23 @@
        "where": ".pricing-card › .pricing-card__btn › a"
       },
       {
-       "t": "ДЛЯ ДОРОСЛИХ",
+       "t": "ОДИН НА ОДИН",
        "where": ".pricing-card › .pricing-card__badge › div"
       },
       {
-       "t": "Індивідуальний дорослий курс",
+       "t": "Індивідуальні заняття",
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
-       "t": "Індивідуально 2–3 рази на тиждень",
+       "t": "6 годин занять, 600 грн за годину",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
-       "t": "Доступ до матеріалів курсу назавжди",
+       "t": "Повна увага викладача",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
-       "t": "Від півтора до восьми місяців",
+       "t": "Доступ до матеріалів назавжди",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
@@ -2599,11 +2603,11 @@
        "where": ".pricing-card__price › .pricing-card__price-label › div"
       },
       {
-       "t": "12 000",
+       "t": "3 600",
        "where": ".pricing-card__price › .pricing-card__price-val › div"
       },
       {
-       "t": "грн/курс",
+       "t": "грн / 6 годин",
        "where": ".pricing-card__price › .pricing-card__price-val › span"
       },
       {
@@ -3560,7 +3564,11 @@
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
-       "t": "Двічі на тиждень або індивідуально — 3 800 грн на місяць.",
+       "t": "Двічі на тиждень у групі — 3 800 грн на місяць.",
+       "where": ".seo-section__grid › .seo-card › li"
+      },
+      {
+       "t": "Індивідуально — 3 600 грн за 6 годин.",
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
@@ -4391,7 +4399,7 @@
        "where": ".pricing-card › .pricing-card__badge › div"
       },
       {
-       "t": "Подвійні групи та інд. навчання",
+       "t": "Подвійні групи",
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
@@ -4427,23 +4435,23 @@
        "where": ".pricing-card › .pricing-card__btn › a"
       },
       {
-       "t": "ДЛЯ ДОРОСЛИХ",
+       "t": "ОДИН НА ОДИН",
        "where": ".pricing-card › .pricing-card__badge › div"
       },
       {
-       "t": "Індивідуальний дорослий курс",
+       "t": "Індивідуальні заняття",
        "where": ".pricing-card › .pricing-card__title › h3"
       },
       {
-       "t": "Індивідуально 2–3 рази на тиждень",
+       "t": "6 годин занять, 600 грн за годину",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
-       "t": "Доступ до матеріалів курсу назавжди",
+       "t": "Повна увага викладача",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
-       "t": "Від півтора до восьми місяців",
+       "t": "Доступ до матеріалів назавжди",
        "where": ".pricing-card › .pricing-card__features › li"
       },
       {
@@ -4451,11 +4459,11 @@
        "where": ".pricing-card__price › .pricing-card__price-label › div"
       },
       {
-       "t": "12 000",
+       "t": "3 600",
        "where": ".pricing-card__price › .pricing-card__price-val › div"
       },
       {
-       "t": "грн/курс",
+       "t": "грн / 6 годин",
        "where": ".pricing-card__price › .pricing-card__price-val › span"
       },
       {
@@ -5312,7 +5320,11 @@
        "where": ".seo-section__grid › .seo-card › li"
       },
       {
-       "t": "Двічі на тиждень або індивідуально — 3 800 грн на місяць.",
+       "t": "Двічі на тиждень у групі — 3 800 грн на місяць.",
+       "where": ".seo-section__grid › .seo-card › li"
+      },
+      {
+       "t": "Індивідуально — 3 600 грн за 6 годин.",
        "where": ".seo-section__grid › .seo-card › li"
       },
       {

@@ -3312,7 +3312,7 @@
                             "marginTop": "12px",
                             "marginBottom": "16px"
                           },
-                          "text": "Подвійні групи та інд. навчання"
+                          "text": "Подвійні групи"
                         },
                         {
                           "key": ".pricing-card__features",
@@ -3377,14 +3377,14 @@
                           "key": ".pricing-card__badge",
                           "tag": "div",
                           "rel": {
-                            "x": 218.7,
+                            "x": 222.1,
                             "y": 0
                           },
                           "size": {
-                            "w": 117.6,
+                            "w": 114.3,
                             "h": 25
                           },
-                          "text": "ДЛЯ ДОРОСЛИХ"
+                          "text": "ОДИН НА ОДИН"
                         },
                         {
                           "key": ".pricing-card__title",
@@ -3401,7 +3401,7 @@
                             "marginTop": "12px",
                             "marginBottom": "16px"
                           },
-                          "text": "Індивідуальний дорослий курс"
+                          "text": "Індивідуальні заняття"
                         },
                         {
                           "key": ".pricing-card__features",
@@ -7083,7 +7083,7 @@
     {
       "viewport": "tablet",
       "width": 1024,
-      "documentHeight": 12741,
+      "documentHeight": 12698,
       "sections": [
         {
           "key": "#header",
@@ -10089,7 +10089,7 @@
           },
           "size": {
             "w": 1024,
-            "h": 845.5
+            "h": 802.1
           },
           "styles": {
             "display": "block",
@@ -10117,7 +10117,7 @@
               },
               "size": {
                 "w": 1024,
-                "h": 685.5
+                "h": 642.1
               },
               "styles": {
                 "display": "block",
@@ -10227,7 +10227,7 @@
                   },
                   "size": {
                     "w": 976,
-                    "h": 437.3
+                    "h": 393.9
                   },
                   "styles": {
                     "display": "grid",
@@ -10254,7 +10254,7 @@
                       },
                       "size": {
                         "w": 312,
-                        "h": 437.3
+                        "h": 393.9
                       },
                       "bordered": true,
                       "children": [
@@ -10297,7 +10297,7 @@
                           },
                           "size": {
                             "w": 262,
-                            "h": 159.4
+                            "h": 116
                           },
                           "styles": {
                             "marginBottom": "20px"
@@ -10308,7 +10308,7 @@
                           "tag": "div",
                           "rel": {
                             "x": 25,
-                            "y": 259.8
+                            "y": 216.4
                           },
                           "size": {
                             "w": 262,
@@ -10324,7 +10324,7 @@
                           "tag": "a",
                           "rel": {
                             "x": 25,
-                            "y": 356.3
+                            "y": 312.9
                           },
                           "size": {
                             "w": 262,
@@ -10343,7 +10343,7 @@
                       },
                       "size": {
                         "w": 312,
-                        "h": 437.3
+                        "h": 393.9
                       },
                       "bordered": true,
                       "children": [
@@ -10369,24 +10369,24 @@
                           },
                           "size": {
                             "w": 262,
-                            "h": 46.8
+                            "h": 23.4
                           },
                           "styles": {
                             "marginTop": "12px",
                             "marginBottom": "16px"
                           },
-                          "text": "Подвійні групи та інд. навчання"
+                          "text": "Подвійні групи"
                         },
                         {
                           "key": ".pricing-card__features",
                           "tag": "ul",
                           "rel": {
                             "x": 25,
-                            "y": 103.8
+                            "y": 80.4
                           },
                           "size": {
                             "w": 262,
-                            "h": 136
+                            "h": 116
                           },
                           "styles": {
                             "marginBottom": "20px"
@@ -10397,7 +10397,7 @@
                           "tag": "div",
                           "rel": {
                             "x": 25,
-                            "y": 259.8
+                            "y": 216.4
                           },
                           "size": {
                             "w": 262,
@@ -10413,7 +10413,7 @@
                           "tag": "a",
                           "rel": {
                             "x": 25,
-                            "y": 356.3
+                            "y": 312.9
                           },
                           "size": {
                             "w": 262,
@@ -10432,7 +10432,7 @@
                       },
                       "size": {
                         "w": 312,
-                        "h": 437.3
+                        "h": 393.9
                       },
                       "bordered": true,
                       "children": [
@@ -10440,14 +10440,14 @@
                           "key": ".pricing-card__badge",
                           "tag": "div",
                           "rel": {
-                            "x": 173.4,
+                            "x": 176.7,
                             "y": 0
                           },
                           "size": {
-                            "w": 117.6,
+                            "w": 114.3,
                             "h": 25
                           },
-                          "text": "ДЛЯ ДОРОСЛИХ"
+                          "text": "ОДИН НА ОДИН"
                         },
                         {
                           "key": ".pricing-card__title",
@@ -10458,24 +10458,24 @@
                           },
                           "size": {
                             "w": 262,
-                            "h": 46.8
+                            "h": 23.4
                           },
                           "styles": {
                             "marginTop": "12px",
                             "marginBottom": "16px"
                           },
-                          "text": "Індивідуальний дорослий курс"
+                          "text": "Індивідуальні заняття"
                         },
                         {
                           "key": ".pricing-card__features",
                           "tag": "ul",
                           "rel": {
                             "x": 25,
-                            "y": 103.8
+                            "y": 80.4
                           },
                           "size": {
                             "w": 262,
-                            "h": 136
+                            "h": 116
                           },
                           "styles": {
                             "marginBottom": "20px"
@@ -10486,7 +10486,7 @@
                           "tag": "div",
                           "rel": {
                             "x": 25,
-                            "y": 259.8
+                            "y": 216.4
                           },
                           "size": {
                             "w": 262,
@@ -10502,7 +10502,7 @@
                           "tag": "a",
                           "rel": {
                             "x": 25,
-                            "y": 356.3
+                            "y": 312.9
                           },
                           "size": {
                             "w": 262,
@@ -10519,7 +10519,7 @@
                   "tag": "p",
                   "rel": {
                     "x": 152,
-                    "y": 634.5
+                    "y": 591.1
                   },
                   "size": {
                     "w": 720,
@@ -10551,7 +10551,7 @@
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 5505.2
+            "y": 5461.8
           },
           "size": {
             "w": 1024,
@@ -10734,14 +10734,14 @@
               ]
             }
           ],
-          "absoluteTop": 5505.2
+          "absoluteTop": 5461.8
         },
         {
           "key": "#reviews",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 5947
+            "y": 5903.6
           },
           "size": {
             "w": 1024,
@@ -11376,14 +11376,14 @@
               ]
             }
           ],
-          "absoluteTop": 5947
+          "absoluteTop": 5903.6
         },
         {
           "key": "#articles",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7180.7
+            "y": 7137.3
           },
           "size": {
             "w": 1024,
@@ -12052,14 +12052,14 @@
               ]
             }
           ],
-          "absoluteTop": 7180.7
+          "absoluteTop": 7137.3
         },
         {
           "key": "#faq",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 7970.2
+            "y": 7926.8
           },
           "size": {
             "w": 1024,
@@ -12412,14 +12412,14 @@
               ]
             }
           ],
-          "absoluteTop": 7970.2
+          "absoluteTop": 7926.8
         },
         {
           "key": "#contact",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 9443
+            "y": 9399.6
           },
           "size": {
             "w": 1024,
@@ -12676,14 +12676,14 @@
               ]
             }
           ],
-          "absoluteTop": 9443
+          "absoluteTop": 9399.6
         },
         {
           "key": "#brief",
           "tag": "section",
           "rel": {
             "x": 0,
-            "y": 10512.2
+            "y": 10468.8
           },
           "size": {
             "w": 1024,
@@ -12866,14 +12866,14 @@
               ]
             }
           ],
-          "absoluteTop": 10512.2
+          "absoluteTop": 10468.8
         },
         {
           "key": ".footer",
           "tag": "footer",
           "rel": {
             "x": 0,
-            "y": 11458.3
+            "y": 11414.9
           },
           "size": {
             "w": 1024,
@@ -14139,14 +14139,14 @@
               ]
             }
           ],
-          "absoluteTop": 11458.3
+          "absoluteTop": 11414.9
         }
       ]
     },
     {
       "viewport": "mobile",
       "width": 390,
-      "documentHeight": 17118,
+      "documentHeight": 17126,
       "sections": [
         {
           "key": "#header",
@@ -17267,7 +17267,7 @@
                             "marginTop": "12px",
                             "marginBottom": "16px"
                           },
-                          "text": "Подвійні групи та інд. навчання"
+                          "text": "Подвійні групи"
                         },
                         {
                           "key": ".pricing-card__features",
@@ -17332,14 +17332,14 @@
                           "key": ".pricing-card__badge",
                           "tag": "div",
                           "rel": {
-                            "x": 219.4,
+                            "x": 222.7,
                             "y": 0
                           },
                           "size": {
-                            "w": 117.6,
+                            "w": 114.3,
                             "h": 25
                           },
-                          "text": "ДЛЯ ДОРОСЛИХ"
+                          "text": "ОДИН НА ОДИН"
                         },
                         {
                           "key": ".pricing-card__title",
@@ -17356,7 +17356,7 @@
                             "marginTop": "12px",
                             "marginBottom": "16px"
                           },
-                          "text": "Індивідуальний дорослий курс"
+                          "text": "Індивідуальні заняття"
                         },
                         {
                           "key": ".pricing-card__features",
@@ -19644,7 +19644,7 @@
           },
           "size": {
             "w": 390,
-            "h": 1777.9
+            "h": 1785.9
           },
           "styles": {
             "display": "block",
@@ -19674,7 +19674,7 @@
               },
               "size": {
                 "w": 390,
-                "h": 1664.9
+                "h": 1672.9
               },
               "styles": {
                 "display": "block",
@@ -19701,7 +19701,7 @@
                   },
                   "size": {
                     "w": 358,
-                    "h": 1664.9
+                    "h": 1672.9
                   },
                   "styles": {
                     "display": "block",
@@ -19758,7 +19758,7 @@
                       },
                       "size": {
                         "w": 358,
-                        "h": 1354.3
+                        "h": 1362.3
                       },
                       "styles": {
                         "marginTop": "32px"
@@ -19812,7 +19812,7 @@
                           },
                           "size": {
                             "w": 358,
-                            "h": 299.2
+                            "h": 307.2
                           },
                           "bordered": true
                         }
@@ -19830,7 +19830,7 @@
           "tag": "footer",
           "rel": {
             "x": 0,
-            "y": 14796
+            "y": 14804
           },
           "size": {
             "w": 390,
@@ -21097,7 +21097,7 @@
               ]
             }
           ],
-          "absoluteTop": 14796
+          "absoluteTop": 14804
         }
       ]
     }
