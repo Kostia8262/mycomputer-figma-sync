@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.education",
  "selector": "section[id], header, footer",
- "takenAt": "2026-12-26",
+ "takenAt": "2026-12-27",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -1781,10 +1781,6 @@
        "where": ".footer__links › .footer__col › li"
       },
       {
-       "t": "Заняття у Дніпрі",
-       "where": ".footer__links › .footer__col › li"
-      },
-      {
        "t": "Навчання за кордоном",
        "where": ".footer__links › .footer__col › li"
       },
@@ -1826,6 +1822,10 @@
       },
       {
        "t": "my.computer.academy25@gmail.com",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "Заняття у Дніпрі",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -1906,22 +1906,6 @@
       },
       {
        "t": "18 років",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Ваше місто:",
-       "where": ".container › .footer__ages › span"
-      },
-      {
-       "t": "усі міста",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Дніпро",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Івано-Франківськ",
        "where": ".container › .footer__ages › a"
       },
       {
@@ -3845,10 +3829,6 @@
        "where": ".footer__links › .footer__col › li"
       },
       {
-       "t": "Заняття у Дніпрі",
-       "where": ".footer__links › .footer__col › li"
-      },
-      {
        "t": "Навчання за кордоном",
        "where": ".footer__links › .footer__col › li"
       },
@@ -3890,6 +3870,10 @@
       },
       {
        "t": "my.computer.academy25@gmail.com",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "Заняття у Дніпрі",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -3970,22 +3954,6 @@
       },
       {
        "t": "18 років",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Ваше місто:",
-       "where": ".container › .footer__ages › span"
-      },
-      {
-       "t": "усі міста",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Дніпро",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Івано-Франківськ",
        "where": ".container › .footer__ages › a"
       },
       {
@@ -5797,10 +5765,6 @@
        "where": ".footer__links › .footer__col › li"
       },
       {
-       "t": "Заняття у Дніпрі",
-       "where": ".footer__links › .footer__col › li"
-      },
-      {
        "t": "Навчання за кордоном",
        "where": ".footer__links › .footer__col › li"
       },
@@ -5842,6 +5806,10 @@
       },
       {
        "t": "my.computer.academy25@gmail.com",
+       "where": ".footer__links › .footer__col › li"
+      },
+      {
+       "t": "Заняття у Дніпрі",
        "where": ".footer__links › .footer__col › li"
       },
       {
@@ -5922,22 +5890,6 @@
       },
       {
        "t": "18 років",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Ваше місто:",
-       "where": ".container › .footer__ages › span"
-      },
-      {
-       "t": "усі міста",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Дніпро",
-       "where": ".container › .footer__ages › a"
-      },
-      {
-       "t": "Івано-Франківськ",
        "where": ".container › .footer__ages › a"
       },
       {

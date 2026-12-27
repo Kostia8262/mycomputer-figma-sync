@@ -7,7 +7,7 @@
     {
       "viewport": "desktop",
       "width": 1440,
-      "documentHeight": 11592,
+      "documentHeight": 11500,
       "sections": [
         {
           "key": "#header",
@@ -5814,7 +5814,7 @@
           },
           "size": {
             "w": 1440,
-            "h": 1255.8
+            "h": 1163.6
           },
           "styles": {
             "display": "block",
@@ -5842,7 +5842,7 @@
               },
               "size": {
                 "w": 1160,
-                "h": 1171.8
+                "h": 1079.6
               },
               "styles": {
                 "display": "block",
@@ -5869,7 +5869,7 @@
                   },
                   "size": {
                     "w": 1112,
-                    "h": 572.2
+                    "h": 535
                   },
                   "styles": {
                     "display": "grid",
@@ -5897,7 +5897,7 @@
                       },
                       "size": {
                         "w": 354.7,
-                        "h": 572.2
+                        "h": 535
                       },
                       "children": [
                         {
@@ -5954,7 +5954,7 @@
                       },
                       "size": {
                         "w": 709.3,
-                        "h": 572.2
+                        "h": 535
                       },
                       "children": [
                         {
@@ -5966,7 +5966,7 @@
                           },
                           "size": {
                             "w": 215.1,
-                            "h": 572.2
+                            "h": 535
                           }
                         },
                         {
@@ -5978,7 +5978,7 @@
                           },
                           "size": {
                             "w": 215.1,
-                            "h": 572.2
+                            "h": 535
                           }
                         },
                         {
@@ -5990,7 +5990,7 @@
                           },
                           "size": {
                             "w": 231.2,
-                            "h": 572.2
+                            "h": 535
                           }
                         }
                       ]
@@ -6002,7 +6002,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 612.2
+                    "y": 575
                   },
                   "size": {
                     "w": 1112,
@@ -6118,7 +6118,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 738.2
+                    "y": 701
                   },
                   "size": {
                     "w": 1112,
@@ -6333,92 +6333,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 793.3
-                  },
-                  "size": {
-                    "w": 1112,
-                    "h": 55.1
-                  },
-                  "styles": {
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "alignItems": "center",
-                    "gap": "6px 14px",
-                    "flexWrap": "wrap",
-                    "paddingTop": "16px",
-                    "paddingBottom": "16px",
-                    "fontFamily": "Inter, -apple-system, \"system-ui\", sans-serif",
-                    "fontSize": "13px",
-                    "fontWeight": "400",
-                    "lineHeight": "22.1px",
-                    "color": "rgba(255, 255, 255, 0.7)",
-                    "opacity": "1",
-                    "borderTopWidth": "1px",
-                    "borderTopColor": "rgba(255, 255, 255, 0.06)",
-                    "textAlign": "start"
-                  },
-                  "bordered": true,
-                  "children": [
-                    {
-                      "key": "span",
-                      "tag": "span",
-                      "rel": {
-                        "x": 0,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 75.7,
-                        "h": 22.1
-                      },
-                      "text": "Ваше місто:"
-                    },
-                    {
-                      "key": "a[0]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 89.7,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 55.2,
-                        "h": 22.1
-                      },
-                      "text": "усі міста"
-                    },
-                    {
-                      "key": "a[1]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 158.9,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 44.9,
-                        "h": 22.1
-                      },
-                      "text": "Дніпро"
-                    },
-                    {
-                      "key": "a[2]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 217.8,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 112.6,
-                        "h": 22.1
-                      },
-                      "text": "Івано-Франківськ"
-                    }
-                  ]
-                },
-                {
-                  "key": ".footer__ages[2]",
-                  "tag": "div",
-                  "rel": {
-                    "x": 24,
-                    "y": 848.4
+                    "y": 756.1
                   },
                   "size": {
                     "w": 1112,
@@ -6764,7 +6679,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 935.6
+                    "y": 843.3
                   },
                   "size": {
                     "w": 1112,
@@ -6898,7 +6813,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 1052.4
+                    "y": 960.1
                   },
                   "size": {
                     "w": 1112,
@@ -7008,7 +6923,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 1105.8
+                    "y": 1013.5
                   },
                   "size": {
                     "w": 1112,
@@ -7083,7 +6998,7 @@
     {
       "viewport": "tablet",
       "width": 1024,
-      "documentHeight": 12698,
+      "documentHeight": 12606,
       "sections": [
         {
           "key": "#header",
@@ -12877,7 +12792,7 @@
           },
           "size": {
             "w": 1024,
-            "h": 1283
+            "h": 1190.8
           },
           "styles": {
             "display": "block",
@@ -12905,7 +12820,7 @@
               },
               "size": {
                 "w": 1024,
-                "h": 1199
+                "h": 1106.8
               },
               "styles": {
                 "display": "block",
@@ -12932,7 +12847,7 @@
                   },
                   "size": {
                     "w": 976,
-                    "h": 599.4
+                    "h": 562.2
                   },
                   "styles": {
                     "display": "grid",
@@ -12960,7 +12875,7 @@
                       },
                       "size": {
                         "w": 309.3,
-                        "h": 599.4
+                        "h": 562.2
                       },
                       "children": [
                         {
@@ -13017,7 +12932,7 @@
                       },
                       "size": {
                         "w": 618.7,
-                        "h": 599.4
+                        "h": 562.2
                       },
                       "children": [
                         {
@@ -13029,7 +12944,7 @@
                           },
                           "size": {
                             "w": 169.8,
-                            "h": 599.4
+                            "h": 562.2
                           }
                         },
                         {
@@ -13041,7 +12956,7 @@
                           },
                           "size": {
                             "w": 169.8,
-                            "h": 599.4
+                            "h": 562.2
                           }
                         },
                         {
@@ -13053,7 +12968,7 @@
                           },
                           "size": {
                             "w": 231.2,
-                            "h": 599.4
+                            "h": 562.2
                           }
                         }
                       ]
@@ -13065,7 +12980,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 639.4
+                    "y": 602.2
                   },
                   "size": {
                     "w": 976,
@@ -13181,7 +13096,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 765.4
+                    "y": 728.2
                   },
                   "size": {
                     "w": 976,
@@ -13396,92 +13311,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 820.5
-                  },
-                  "size": {
-                    "w": 976,
-                    "h": 55.1
-                  },
-                  "styles": {
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "alignItems": "center",
-                    "gap": "6px 14px",
-                    "flexWrap": "wrap",
-                    "paddingTop": "16px",
-                    "paddingBottom": "16px",
-                    "fontFamily": "Inter, -apple-system, \"system-ui\", sans-serif",
-                    "fontSize": "13px",
-                    "fontWeight": "400",
-                    "lineHeight": "22.1px",
-                    "color": "rgba(255, 255, 255, 0.7)",
-                    "opacity": "1",
-                    "borderTopWidth": "1px",
-                    "borderTopColor": "rgba(255, 255, 255, 0.06)",
-                    "textAlign": "start"
-                  },
-                  "bordered": true,
-                  "children": [
-                    {
-                      "key": "span",
-                      "tag": "span",
-                      "rel": {
-                        "x": 0,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 75.7,
-                        "h": 22.1
-                      },
-                      "text": "Ваше місто:"
-                    },
-                    {
-                      "key": "a[0]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 89.7,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 55.2,
-                        "h": 22.1
-                      },
-                      "text": "усі міста"
-                    },
-                    {
-                      "key": "a[1]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 158.9,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 44.9,
-                        "h": 22.1
-                      },
-                      "text": "Дніпро"
-                    },
-                    {
-                      "key": "a[2]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 217.8,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 112.6,
-                        "h": 22.1
-                      },
-                      "text": "Івано-Франківськ"
-                    }
-                  ]
-                },
-                {
-                  "key": ".footer__ages[2]",
-                  "tag": "div",
-                  "rel": {
-                    "x": 24,
-                    "y": 875.6
+                    "y": 783.3
                   },
                   "size": {
                     "w": 976,
@@ -13827,7 +13657,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 962.8
+                    "y": 870.5
                   },
                   "size": {
                     "w": 976,
@@ -13961,7 +13791,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 1079.6
+                    "y": 987.3
                   },
                   "size": {
                     "w": 976,
@@ -14071,7 +13901,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 24,
-                    "y": 1133
+                    "y": 1040.7
                   },
                   "size": {
                     "w": 976,
@@ -14146,7 +13976,7 @@
     {
       "viewport": "mobile",
       "width": 390,
-      "documentHeight": 17126,
+      "documentHeight": 17071,
       "sections": [
         {
           "key": "#header",
@@ -19834,7 +19664,7 @@
           },
           "size": {
             "w": 390,
-            "h": 2321.9
+            "h": 2266.8
           },
           "styles": {
             "display": "block",
@@ -19862,7 +19692,7 @@
               },
               "size": {
                 "w": 390,
-                "h": 2237.9
+                "h": 2182.8
               },
               "styles": {
                 "display": "block",
@@ -19998,7 +19828,7 @@
                           },
                           "size": {
                             "w": 358,
-                            "h": 545
+                            "h": 507.8
                           }
                         },
                         {
@@ -20006,11 +19836,11 @@
                           "tag": "div",
                           "rel": {
                             "x": 0,
-                            "y": 914.9
+                            "y": 877.7
                           },
                           "size": {
                             "w": 358,
-                            "h": 136
+                            "h": 173.1
                           }
                         }
                       ]
@@ -20357,91 +20187,6 @@
                   },
                   "size": {
                     "w": 358,
-                    "h": 55.1
-                  },
-                  "styles": {
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "alignItems": "center",
-                    "gap": "6px 14px",
-                    "flexWrap": "wrap",
-                    "paddingTop": "16px",
-                    "paddingBottom": "16px",
-                    "fontFamily": "Inter, -apple-system, \"system-ui\", sans-serif",
-                    "fontSize": "13px",
-                    "fontWeight": "400",
-                    "lineHeight": "22.1px",
-                    "color": "rgba(255, 255, 255, 0.7)",
-                    "opacity": "1",
-                    "borderTopWidth": "1px",
-                    "borderTopColor": "rgba(255, 255, 255, 0.06)",
-                    "textAlign": "start"
-                  },
-                  "bordered": true,
-                  "children": [
-                    {
-                      "key": "span",
-                      "tag": "span",
-                      "rel": {
-                        "x": 0,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 75.7,
-                        "h": 22.1
-                      },
-                      "text": "Ваше місто:"
-                    },
-                    {
-                      "key": "a[0]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 89.7,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 55.2,
-                        "h": 22.1
-                      },
-                      "text": "усі міста"
-                    },
-                    {
-                      "key": "a[1]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 158.9,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 44.9,
-                        "h": 22.1
-                      },
-                      "text": "Дніпро"
-                    },
-                    {
-                      "key": "a[2]",
-                      "tag": "a",
-                      "rel": {
-                        "x": 217.8,
-                        "y": 17
-                      },
-                      "size": {
-                        "w": 112.6,
-                        "h": 22.1
-                      },
-                      "text": "Івано-Франківськ"
-                    }
-                  ]
-                },
-                {
-                  "key": ".footer__ages[2]",
-                  "tag": "div",
-                  "rel": {
-                    "x": 16,
-                    "y": 1681.9
-                  },
-                  "size": {
-                    "w": 358,
                     "h": 195.6
                   },
                   "styles": {
@@ -20784,7 +20529,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 16,
-                    "y": 1881.5
+                    "y": 1826.4
                   },
                   "size": {
                     "w": 358,
@@ -20918,7 +20663,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 16,
-                    "y": 2052.1
+                    "y": 1997
                   },
                   "size": {
                     "w": 358,
@@ -21028,7 +20773,7 @@
                   "tag": "div",
                   "rel": {
                     "x": 16,
-                    "y": 2153.1
+                    "y": 2098
                   },
                   "size": {
                     "w": 358,
