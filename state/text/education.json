@@ -1,7 +1,7 @@
 {
  "url": "https://mycomputer.education",
  "selector": "section[id], header, footer",
- "takenAt": "2026-12-31",
+ "takenAt": "2027-01-02",
  "caveat": "регистр и вид тире не сверяются: в макете это стиль (text-transform), а не содержание",
  "viewports": [
   {
@@ -646,7 +646,7 @@
        "where": ".stats__card-body › .stats__card-desc › div"
       },
       {
-       "t": "27",
+       "t": "28",
        "where": ".stats__card-number › .stats__number › span"
       },
       {
@@ -2045,7 +2045,7 @@
        "where": ".container › .footer__legal › a"
       },
       {
-       "t": "© 2026 My Computer Academy. Всі права захищені.",
+       "t": "© 2027 My Computer Academy. Всі права захищені.",
        "where": ".footer__bottom › .footer__bottom-left › p"
       },
       {
@@ -2694,7 +2694,7 @@
        "where": ".stats__card-body › .stats__card-desc › div"
       },
       {
-       "t": "27",
+       "t": "28",
        "where": ".stats__card-number › .stats__number › span"
       },
       {
@@ -4093,7 +4093,7 @@
        "where": ".container › .footer__legal › a"
       },
       {
-       "t": "© 2026 My Computer Academy. Всі права захищені.",
+       "t": "© 2027 My Computer Academy. Всі права захищені.",
        "where": ".footer__bottom › .footer__bottom-left › p"
       },
       {
@@ -4718,7 +4718,7 @@
        "where": ".stats__card-body › .stats__card-desc › div"
       },
       {
-       "t": "27",
+       "t": "28",
        "where": ".stats__card-number › .stats__number › span"
       },
       {
@@ -6029,7 +6029,7 @@
        "where": ".container › .footer__legal › a"
       },
       {
-       "t": "© 2026 My Computer Academy. Всі права захищені.",
+       "t": "© 2027 My Computer Academy. Всі права захищені.",
        "where": ".footer__bottom › .footer__bottom-left › p"
       },
       {
